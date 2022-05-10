@@ -1,5 +1,7 @@
-Attributes
+### Attributes ###
 
+| | |
+| --- | ------- |
 | str | weapons |
 | dex | tactics |
 | con | life support |
@@ -11,6 +13,7 @@ When you **survey your surroundings** roll + sensors ...
 
 When you **act despite an impending threat** ...
 
+```
 tactical
 security
 operations
@@ -21,8 +24,10 @@ propulsion
 medical
 communications
 damage control
+```
 
-Ship roles
+### Ship roles ###
+
 * escort / warship / destroyer
 * research vessel / science ship / survey ship
 * colony ship / construction ship
@@ -36,7 +41,8 @@ Ship roles
 * prison ship
 * blockade ship
 
-Access to the surface
+### Access to the surface ###
+
 Teleportation or shuttles or ship landing
 
 +Directive
